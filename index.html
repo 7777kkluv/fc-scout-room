@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#122a24">
+<title>国服球员数据库 · FC球探室</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./css/base.css"><link rel="stylesheet" href="./css/pages.css">
+</head><body><a class="skip" href="#app">跳到主要内容</a><header class="mast"><div class="wrap mast-inner"><a class="brand" href="./"><span class="brandmark" aria-hidden="true">FC</span>球探室</a><nav aria-label="主导航"><a aria-current="page" href="./">球员库</a><a  href="./compare.html">球员对比</a></nav><a class="about-link" href="#sources">数据说明</a></div></header>
+<main id="app" class="wrap"><section class="hero"><div class="field-lines" aria-hidden="true"></div><div class="hero-copy"><p class="region"><i></i>FC 足球世界 · 中国版</p><h1>球员数据库<span>.</span></h1><p class="subtitle">查找国服球员卡，对比同位置、同总评的能力差异。</p><div class="metrics" id="metrics" aria-live="polite">正在载入球员资料…</div></div>
+<figure class="deck"><div class="fan"><img class="foil f1" src="./assets/cards/toty25-yamal.jpg" alt="亚马尔年度最佳提名卡"><img class="foil f2" src="./assets/cards/toty25-bellingham.jpg" alt="贝林厄姆年度最佳提名卡"><img class="foil f3" src="./assets/cards/toty25-haaland.jpg" alt="哈兰德年度最佳提名卡"></div><figcaption>25 年度最佳提名</figcaption></figure></section>
+<section class="library"><div class="section-title"><h2>球员库</h2><span class="updated" id="updated"></span></div>
+<div class="filters panel"><label class="search-box"><span class="magnify" aria-hidden="true"></span><input id="query" type="search" aria-label="搜索球员姓名、别名或活动" placeholder="搜索球员姓名、英文名或别名"></label>
+<div class="controls"><div class="group-tabs" id="groups" aria-label="场上区域"></div><div class="filter-selects"><label><span>位置</span><select id="position" aria-label="筛选主位置"></select></label><label><span>总评</span><select id="ovr" aria-label="筛选总评"></select></label><label><span>活动</span><select id="series" aria-label="筛选活动"></select></label></div></div></div>
+<div class="results-bar"><p id="count" aria-live="polite"></p><div><label class="checkbox"><input id="complete" type="checkbox">完整六维</label><select class="sort" aria-label="排序" id="order"><option value="recommended">优先完整资料</option><option value="ovr">总评从高到低</option><option value="total">六维总和排序</option><option value="name">按姓名排序</option></select></div></div>
+<div class="panel result-list"><div class="list-head result-row" aria-hidden="true"><span>球员 / PLAYER</span><span>总评</span><span>主位置</span><span>活动版本</span><span>六维总和</span><span></span></div><div id="results"></div></div><div id="pagination" class="pagination"></div></section></main>
+<footer class="wrap"><details id="sources"><summary>数据来源与收录范围</summary><p>本站整理《FC足球世界》国服官方账号公开的活动名单、卡面和属性对照图。每张卡的详情页附有原文链接。数据库按批次增补，六维尚未核对的卡片仅展示已知数值。专题对照卡的活动名称以原图为准，未明确时保留专题标记。</p></details><span>FC 球探室 · 玩家资料站</span></footer>
+<noscript>请启用 JavaScript 以搜索和对比球员。</noscript>
+<script type="module" src="./js/pages/catalog.js"></script></body></html>
