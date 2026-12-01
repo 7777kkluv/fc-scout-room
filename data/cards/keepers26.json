@@ -1,0 +1,54 @@
+{
+  "source": "https://www.taptap.cn/moment/856537663388254263",
+  "checked": "2026-11-30",
+  "cards": [
+    {
+      "id": "keepers26-courtois",
+      "playerId": "courtois",
+      "series": "世界之巅",
+      "position": "GK",
+      "ovr": 146,
+      "attributes": {
+        "diving": 870,
+        "positioning": 877,
+        "handling": 879,
+        "reflexes": 880,
+        "kicking": 840,
+        "physical": 852
+      },
+      "image": "assets/cards/keepers26-courtois.jpg"
+    },
+    {
+      "id": "keepers26-alisson",
+      "playerId": "alisson",
+      "series": "国服专题对照卡",
+      "position": "GK",
+      "ovr": 146,
+      "attributes": {
+        "diving": 872,
+        "positioning": 880,
+        "handling": 870,
+        "reflexes": 879,
+        "kicking": 872,
+        "physical": 838
+      },
+      "image": "assets/cards/keepers26-alisson.jpg"
+    },
+    {
+      "id": "keepers26-schmeichel",
+      "playerId": "schmeichel",
+      "series": "国服专题对照卡",
+      "position": "GK",
+      "ovr": 146,
+      "attributes": {
+        "diving": 877,
+        "positioning": 872,
+        "handling": 864,
+        "reflexes": 880,
+        "kicking": 870,
+        "physical": 836
+      },
+      "image": "assets/cards/keepers26-schmeichel.jpg"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+[
+  {"id":"courtois","name":"库尔图瓦","en":"Thibaut Courtois","aliases":["裤袜"]},
+  {"id":"alisson","name":"阿利松","en":"Alisson Becker","aliases":["阿利森"]},
+  {"id":"schmeichel","name":"舒梅切尔","en":"Peter Schmeichel","aliases":["彼得·舒梅切尔"]},
+  {
+    "id": "kulusevski",
+    "name": "库卢塞夫斯基",
+    "en": "Dejan Kulusevski",
+    "aliases": [
+      "库卢"
+    ]
+  },
+  {
+    "id": "liao",
+    "name": "廖锦涛",
+    "en": "Liao Jintao",
+    "aliases": []
+  },
+  {
+    "id": "zhang",
+    "name": "张稀哲",
+    "en": "Zhang Xizhe",
+    "aliases": []
+  },
+  {
+    "id": "vandeven",
+    "name": "范德芬",
+    "en": "Micky van de Ven",
+    "aliases": [
+      "范德文"
+    ]
+  },
+  {
+    "id": "vanhecke",
+    "name": "凡赫克",
+    "en": "Jan Paul van Hecke",
+    "aliases": [
+      "范赫克"
+    ]
+  },
+  {
+    "id": "lacroix",
+    "name": "拉克鲁瓦",
+    "en": "Maxence Lacroix",
+    "aliases": []
+  },
+  {
+    "id": "kudus",
+    "name": "库杜斯",
+    "en": "Mohammed Kudus",
+    "aliases": []
+  },
+  {
+    "id": "cunha",
+    "name": "马特乌斯·库尼亚",
+    "en": "Matheus Cunha",
+    "aliases": [
+      "库尼亚"
+    ]
+  },
+  {
+    "id": "ndiaye",
+    "name": "恩迪亚耶",
+    "en": "Iliman Ndiaye",
+    "aliases": []
+  },
+  {
+    "id": "ginola",
+    "name": "吉诺拉",
+    "en": "David Ginola",
+    "aliases": []
+  },
+  {
+    "id": "ronaldo",
+    "name": "C.罗纳尔多",
+    "en": "Cristiano Ronaldo",
+    "aliases": [
+      "C罗",
+      "总裁",
+      "CR7",
+      "克里斯蒂亚诺·罗纳尔多"
+    ]
+  },
+  {
+    "id": "rivaldo",
+    "name": "里瓦尔多",
+    "en": "Rivaldo",
+    "aliases": []
+  },
+  {
+    "id": "mendes",
+    "name": "努诺·门德斯",
+    "en": "Nuno Mendes",
+    "aliases": [
+      "门德斯"
+    ]
+  },
+  {
+    "id": "dimarco",
+    "name": "迪马尔科",
+    "en": "Federico Dimarco",
+    "aliases": []
+  },
+  {
+    "id": "cucurella",
+    "name": "库库雷利亚",
+    "en": "Marc Cucurella",
+    "aliases": []
+  },
+  {
+    "id": "laporte",
+    "name": "拉波尔特",
+    "en": "Aymeric Laporte",
+    "aliases": []
+  },
+  {
+    "id": "schlotterbeck",
+    "name": "施洛特贝克",
+    "en": "Nico Schlotterbeck",
+    "aliases": []
+  },
+  {
+    "id": "vandijk",
+    "name": "范戴克",
+    "en": "Virgil van Dijk",
+    "aliases": [
+      "VVD"
+    ]
+  },
+  {
+    "id": "rodri",
+    "name": "罗德里",
+    "en": "Rodri",
+    "aliases": []
+  },
+  {
+    "id": "martinez",
+    "name": "马丁内斯",
+    "en": "Emiliano Martínez",
+    "aliases": [
+      "大马丁"
+    ]
+  },
+  {
+    "id": "bellingham",
+    "name": "贝林厄姆",
+    "en": "Jude Bellingham",
+    "aliases": [
+      "贝林"
+    ]
+  },
+  {
+    "id": "saliba",
+    "name": "萨利巴",
+    "en": "William Saliba",
+    "aliases": []
+  },
+  {
+    "id": "vinicius",
+    "name": "维尼修斯",
+    "en": "Vinícius Júnior",
+    "aliases": [
+      "维尼",
+      "Vini"
+    ]
+  },
+  {
+    "id": "yamal",
+    "name": "拉明·亚马尔",
+    "en": "Lamine Yamal",
+    "aliases": [
+      "亚马尔"
+    ]
+  },
+  {
+    "id": "rudiger",
+    "name": "吕迪格",
+    "en": "Antonio Rüdiger",
+    "aliases": []
+  },
+  {
+    "id": "palmer",
+    "name": "帕尔默",
+    "en": "Cole Palmer",
+    "aliases": []
+  },
+  {
+    "id": "rice",
+    "name": "赖斯",
+    "en": "Declan Rice",
+    "aliases": []
+  },
+  {
+    "id": "kimmich",
+    "name": "基米希",
+    "en": "Joshua Kimmich",
+    "aliases": []
+  },
+  {
+    "id": "calhanoglu",
+    "name": "恰尔汗奥卢",
+    "en": "Hakan Çalhanoğlu",
+    "aliases": [
+      "恰球王"
+    ]
+  },
+  {
+    "id": "griezmann",
+    "name": "格里兹曼",
+    "en": "Antoine Griezmann",
+    "aliases": [
+      "格子"
+    ]
+  },
+  {
+    "id": "haaland",
+    "name": "哈兰德",
+    "en": "Erling Haaland",
+    "aliases": [
+      "魔人"
+    ]
+  },
+  {
+    "id": "gvardiol",
+    "name": "格瓦迪奥尔",
+    "en": "Joško Gvardiol",
+    "aliases": []
+  },
+  {
+    "id": "donnarumma",
+    "name": "多纳鲁马",
+    "en": "Gianluigi Donnarumma",
+    "aliases": [
+      "多多"
+    ]
+  },
+  {
+    "id": "odegaard",
+    "name": "厄德高",
+    "en": "Martin Ødegaard",
+    "aliases": [
+      "厄德髙"
+    ]
+  },
+  {
+    "id": "brandt",
+    "name": "布兰特",
+    "en": "Julian Brandt",
+    "aliases": []
+  },
+  {
+    "id": "salah",
+    "name": "萨拉赫",
+    "en": "Mohamed Salah",
+    "aliases": []
+  },
+  {
+    "id": "kane",
+    "name": "凯恩",
+    "en": "Harry Kane",
+    "aliases": []
+  },
+  {
+    "id": "maignan",
+    "name": "迈尼昂",
+    "en": "Mike Maignan",
+    "aliases": []
+  },
+  {
+    "id": "valverde",
+    "name": "巴尔韦德",
+    "en": "Federico Valverde",
+    "aliases": []
+  },
+  {
+    "id": "messi",
+    "name": "梅西",
+    "en": "Lionel Messi",
+    "aliases": [
+      "球王",
+      "里奥·梅西"
+    ]
+  },
+  {
+    "id": "vitinha",
+    "name": "维蒂尼亚",
+    "en": "Vitinha",
+    "aliases": []
+  },
+  {
+    "id": "theo",
+    "name": "特奥·埃尔南德斯",
+    "en": "Theo Hernández",
+    "aliases": [
+      "特奥"
+    ]
+  }
+]

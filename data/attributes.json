@@ -1,0 +1,18 @@
+{
+  "outfield": {
+    "pace": "速度",
+    "shooting": "射门",
+    "passing": "传球",
+    "dribbling": "盘带",
+    "defending": "防守",
+    "physical": "体格"
+  },
+  "goalkeeper": {
+    "diving": "扑救",
+    "positioning": "站位",
+    "handling": "接球",
+    "reflexes": "扑救反应",
+    "kicking": "踢球",
+    "physical": "体格"
+  }
+}

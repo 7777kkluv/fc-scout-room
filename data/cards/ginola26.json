@@ -1,0 +1,54 @@
+{
+  "source": "https://www.taptap.cn/moment/854857057583500132",
+  "checked": "2026-11-30",
+  "cards": [
+    {
+      "id": "ginola26-ginola",
+      "playerId": "ginola",
+      "series": "赛季最佳",
+      "position": "LM",
+      "ovr": 149,
+      "attributes": {
+        "pace": 1008,
+        "shooting": 1001,
+        "passing": 997,
+        "dribbling": 1001,
+        "defending": 849,
+        "physical": 997
+      },
+      "image": "assets/cards/ginola26-ginola.jpg"
+    },
+    {
+      "id": "ginola26-ronaldo",
+      "playerId": "ronaldo",
+      "series": "国服专题对照卡",
+      "position": "LW",
+      "ovr": 149,
+      "attributes": {
+        "pace": 1008,
+        "shooting": 1002,
+        "passing": 939,
+        "dribbling": 963,
+        "defending": 716,
+        "physical": 961
+      },
+      "image": "assets/cards/ginola26-ronaldo.jpg"
+    },
+    {
+      "id": "ginola26-rivaldo",
+      "playerId": "rivaldo",
+      "series": "赛季最佳",
+      "position": "LW",
+      "ovr": 149,
+      "attributes": {
+        "pace": 1001,
+        "shooting": 1001,
+        "passing": 994,
+        "dribbling": 1005,
+        "defending": 773,
+        "physical": 938
+      },
+      "image": "assets/cards/ginola26-rivaldo.jpg"
+    }
+  ]
+}

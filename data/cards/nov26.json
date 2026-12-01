@@ -1,0 +1,150 @@
+{
+  "source": "https://www.taptap.cn/moment/876600809830223798",
+  "checked": "2026-11-30",
+  "cards": [
+    {
+      "id": "nov26-kulusevski",
+      "playerId": "kulusevski",
+      "series": "队长小翼",
+      "position": "CM",
+      "ovr": 148,
+      "attributes": {
+        "pace": 939,
+        "shooting": 936,
+        "passing": 948,
+        "dribbling": 947,
+        "defending": 898,
+        "physical": 908
+      },
+      "image": "assets/cards/nov26-kulusevski.jpg"
+    },
+    {
+      "id": "nov26-liao",
+      "playerId": "liao",
+      "series": "大连英博足球城",
+      "position": "CM",
+      "ovr": 148,
+      "attributes": {
+        "pace": 944,
+        "shooting": 925,
+        "passing": 953,
+        "dribbling": 939,
+        "defending": 938,
+        "physical": 916
+      },
+      "image": "assets/cards/nov26-liao.jpg"
+    },
+    {
+      "id": "nov26-zhang",
+      "playerId": "zhang",
+      "series": "国服专题对照卡",
+      "position": "CM",
+      "ovr": 148,
+      "attributes": {
+        "pace": 951,
+        "shooting": 957,
+        "passing": 964,
+        "dribbling": 964,
+        "defending": 885,
+        "physical": 940
+      },
+      "image": "assets/cards/nov26-zhang.jpg"
+    },
+    {
+      "id": "nov26-vandeven",
+      "playerId": "vandeven",
+      "series": "队长小翼",
+      "position": "CB",
+      "ovr": 148,
+      "attributes": {
+        "pace": 957,
+        "shooting": 820,
+        "passing": 841,
+        "dribbling": 859,
+        "defending": 951,
+        "physical": 954
+      },
+      "image": "assets/cards/nov26-vandeven.jpg"
+    },
+    {
+      "id": "nov26-vanhecke",
+      "playerId": "vanhecke",
+      "series": "创始周年庆",
+      "position": "CB",
+      "ovr": 148,
+      "attributes": {
+        "pace": 956,
+        "shooting": 794,
+        "passing": 923,
+        "dribbling": 914,
+        "defending": 948,
+        "physical": 951
+      },
+      "image": "assets/cards/nov26-vanhecke.jpg"
+    },
+    {
+      "id": "nov26-lacroix",
+      "playerId": "lacroix",
+      "series": "队长小翼",
+      "position": "CB",
+      "ovr": 148,
+      "attributes": {
+        "pace": 952,
+        "shooting": 750,
+        "passing": 830,
+        "dribbling": 868,
+        "defending": 944,
+        "physical": 938
+      },
+      "image": "assets/cards/nov26-lacroix.jpg"
+    },
+    {
+      "id": "nov26-kudus",
+      "playerId": "kudus",
+      "series": "队长小翼",
+      "position": "RM",
+      "ovr": 147,
+      "attributes": {
+        "pace": 916,
+        "shooting": 872,
+        "passing": 860,
+        "dribbling": 903,
+        "defending": 786,
+        "physical": 864
+      },
+      "image": "assets/cards/nov26-kudus.jpg"
+    },
+    {
+      "id": "nov26-cunha",
+      "playerId": "cunha",
+      "series": "队长小翼",
+      "position": "LM",
+      "ovr": 147,
+      "attributes": {
+        "pace": 905,
+        "shooting": 910,
+        "passing": 878,
+        "dribbling": 904,
+        "defending": 714,
+        "physical": 856
+      },
+      "image": "assets/cards/nov26-cunha.jpg"
+    },
+    {
+      "id": "nov26-ndiaye",
+      "playerId": "ndiaye",
+      "series": "队长小翼",
+      "position": "LM",
+      "ovr": 147,
+      "attributes": {
+        "pace": 917,
+        "shooting": 911,
+        "passing": 871,
+        "dribbling": 909,
+        "defending": 729,
+        "physical": 828
+      },
+      "image": "assets/cards/nov26-ndiaye.jpg"
+    }
+  ]
+}

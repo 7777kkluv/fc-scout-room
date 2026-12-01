@@ -1,0 +1,240 @@
+{
+  "source": "https://www.taptap.cn/moment/631478454088370297",
+  "checked": "2026-11-30",
+  "cards": [
+    {
+      "id": "toty25-rodri",
+      "playerId": "rodri",
+      "series": "25年度最佳提名",
+      "position": "CDM",
+      "ovr": 145,
+      "attributes": {},
+      "image": "assets/cards/toty25-rodri.jpg"
+    },
+    {
+      "id": "toty25-martinez",
+      "playerId": "martinez",
+      "series": "25年度最佳提名",
+      "position": "GK",
+      "ovr": 145,
+      "attributes": {},
+      "image": "assets/cards/toty25-martinez.jpg"
+    },
+    {
+      "id": "toty25-bellingham",
+      "playerId": "bellingham",
+      "series": "25年度最佳提名",
+      "position": "CM",
+      "ovr": 145,
+      "attributes": {},
+      "image": "assets/cards/toty25-bellingham.jpg"
+    },
+    {
+      "id": "toty25-saliba",
+      "playerId": "saliba",
+      "series": "25年度最佳提名",
+      "position": "CB",
+      "ovr": 145,
+      "attributes": {},
+      "image": "assets/cards/toty25-saliba.jpg"
+    },
+    {
+      "id": "toty25-vinicius",
+      "playerId": "vinicius",
+      "series": "25年度最佳提名",
+      "position": "LW",
+      "ovr": 145,
+      "attributes": {},
+      "image": "assets/cards/toty25-vinicius.jpg"
+    },
+    {
+      "id": "toty25-yamal",
+      "playerId": "yamal",
+      "series": "25年度最佳提名",
+      "position": "RW",
+      "ovr": 145,
+      "attributes": {},
+      "image": "assets/cards/toty25-yamal.jpg"
+    },
+    {
+      "id": "toty25-rudiger",
+      "playerId": "rudiger",
+      "series": "25年度最佳提名",
+      "position": "CB",
+      "ovr": 145,
+      "attributes": {},
+      "image": "assets/cards/toty25-rudiger.jpg"
+    },
+    {
+      "id": "toty25-palmer",
+      "playerId": "palmer",
+      "series": "25年度最佳提名",
+      "position": "CF",
+      "ovr": 144,
+      "attributes": {},
+      "image": "assets/cards/toty25-palmer.jpg"
+    },
+    {
+      "id": "toty25-rice",
+      "playerId": "rice",
+      "series": "25年度最佳提名",
+      "position": "CDM",
+      "ovr": 144,
+      "attributes": {},
+      "image": "assets/cards/toty25-rice.jpg"
+    },
+    {
+      "id": "toty25-kimmich",
+      "playerId": "kimmich",
+      "series": "25年度最佳提名",
+      "position": "RB",
+      "ovr": 144,
+      "attributes": {},
+      "image": "assets/cards/toty25-kimmich.jpg"
+    },
+    {
+      "id": "toty25-calhanoglu",
+      "playerId": "calhanoglu",
+      "series": "25年度最佳提名",
+      "position": "CDM",
+      "ovr": 144,
+      "attributes": {},
+      "image": "assets/cards/toty25-calhanoglu.jpg"
+    },
+    {
+      "id": "toty25-dimarco",
+      "playerId": "dimarco",
+      "series": "25年度最佳提名",
+      "position": "LB",
+      "ovr": 144,
+      "attributes": {},
+      "image": "assets/cards/toty25-dimarco.jpg"
+    },
+    {
+      "id": "toty25-griezmann",
+      "playerId": "griezmann",
+      "series": "25年度最佳提名",
+      "position": "ST",
+      "ovr": 144,
+      "attributes": {},
+      "image": "assets/cards/toty25-griezmann.jpg"
+    },
+    {
+      "id": "toty25-haaland",
+      "playerId": "haaland",
+      "series": "25年度最佳提名",
+      "position": "ST",
+      "ovr": 143,
+      "attributes": {},
+      "image": "assets/cards/toty25-haaland.jpg"
+    },
+    {
+      "id": "toty25-gvardiol",
+      "playerId": "gvardiol",
+      "series": "25年度最佳提名",
+      "position": "LB",
+      "ovr": 143,
+      "attributes": {},
+      "image": "assets/cards/toty25-gvardiol.jpg"
+    },
+    {
+      "id": "toty25-donnarumma",
+      "playerId": "donnarumma",
+      "series": "25年度最佳提名",
+      "position": "GK",
+      "ovr": 143,
+      "attributes": {},
+      "image": "assets/cards/toty25-donnarumma.jpg"
+    },
+    {
+      "id": "toty25-odegaard",
+      "playerId": "odegaard",
+      "series": "25年度最佳提名",
+      "position": "CM",
+      "ovr": 143,
+      "attributes": {},
+      "image": "assets/cards/toty25-odegaard.jpg"
+    },
+    {
+      "id": "toty25-brandt",
+      "playerId": "brandt",
+      "series": "25年度最佳提名",
+      "position": "CM",
+      "ovr": 143,
+      "attributes": {},
+      "image": "assets/cards/toty25-brandt.jpg"
+    },
+    {
+      "id": "toty25-salah",
+      "playerId": "salah",
+      "series": "25年度最佳提名",
+      "position": "RW",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-salah.jpg"
+    },
+    {
+      "id": "toty25-kane",
+      "playerId": "kane",
+      "series": "25年度最佳提名",
+      "position": "ST",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-kane.jpg"
+    },
+    {
+      "id": "toty25-maignan",
+      "playerId": "maignan",
+      "series": "25年度最佳提名",
+      "position": "GK",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-maignan.jpg"
+    },
+    {
+      "id": "toty25-valverde",
+      "playerId": "valverde",
+      "series": "25年度最佳提名",
+      "position": "CM",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-valverde.jpg"
+    },
+    {
+      "id": "toty25-ronaldo",
+      "playerId": "ronaldo",
+      "series": "25年度最佳提名",
+      "position": "ST",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-ronaldo.jpg"
+    },
+    {
+      "id": "toty25-messi",
+      "playerId": "messi",
+      "series": "25年度最佳提名",
+      "position": "RW",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-messi.jpg"
+    },
+    {
+      "id": "toty25-vitinha",
+      "playerId": "vitinha",
+      "series": "25年度最佳提名",
+      "position": "CM",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-vitinha.jpg"
+    },
+    {
+      "id": "toty25-theo",
+      "playerId": "theo",
+      "series": "25年度最佳提名",
+      "position": "LB",
+      "ovr": 142,
+      "attributes": {},
+      "image": "assets/cards/toty25-theo.jpg"
+    }
+  ]
+}
